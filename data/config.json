@@ -1,0 +1,40 @@
+{
+  "title": "Indian Accessibility Tools",
+  "purpose": "Find India-affiliated assistive technology by intended use, platform and availability, without claiming clinical efficacy or compliance.",
+  "categories": [
+    "Screen readers",
+    "Keyboard navigation",
+    "Alternative input",
+    "Speech recognition",
+    "Text-to-speech",
+    "Visual accessibility",
+    "Hearing accessibility",
+    "Cognitive accessibility",
+    "Accessible education",
+    "Communication aids",
+    "Accessibility testing",
+    "Accessible Indian-language computing",
+    "Assistive hardware and software"
+  ],
+  "kind": "accessibility",
+  "required_fields": [
+    "name",
+    "category",
+    "url",
+    "primary_source",
+    "affiliation_source",
+    "affiliation_evidence",
+    "description",
+    "verified_on",
+    "status",
+    "metadata"
+  ],
+  "metadata_fields": [
+    "platforms",
+    "languages",
+    "availability",
+    "pricing",
+    "license",
+    "type"
+  ]
+}
