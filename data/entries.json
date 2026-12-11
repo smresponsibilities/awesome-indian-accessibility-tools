@@ -82,5 +82,68 @@
       "license": "proprietary",
       "type": "commercial software"
     }
+  },
+  {
+    "name": "SATYA",
+    "category": "Accessibility testing",
+    "url": "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+    "primary_source": "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+    "affiliation_source": "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+    "affiliation_evidence": "Chrome Web Store identifies provider as C-DAC Mumbai.",
+    "description": "Browser extension that scans individual pages or samples multiple URLs and reports detected accessibility issues with remediation references.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Chrome"
+      ],
+      "languages": "English",
+      "availability": "Chrome Web Store listing",
+      "pricing": "not verified",
+      "license": "not verified",
+      "type": "government institution software; automated testing not compliance certification"
+    }
+  },
+  {
+    "name": "AMASAMYA",
+    "category": "Accessibility testing",
+    "url": "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+    "primary_source": "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+    "affiliation_source": "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+    "affiliation_evidence": "Developer's public listing identifies Chennai, India.",
+    "description": "Browser audit extension with keyboard-oriented interface and comparisons of findings across audits.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Chrome"
+      ],
+      "languages": "English",
+      "availability": "Chrome Web Store listing",
+      "pricing": "not verified",
+      "license": "not verified",
+      "type": "independent software; automated testing not compliance certification"
+    }
+  },
+  {
+    "name": "WAccess",
+    "category": "Accessibility testing",
+    "url": "https://sites.google.com/iittp.ac.in/waccess",
+    "primary_source": "https://sites.google.com/iittp.ac.in/waccess",
+    "affiliation_source": "https://sites.google.com/iittp.ac.in/waccess",
+    "affiliation_evidence": "Project page hosted on IIT Tirupati institutional domain.",
+    "description": "Research tool that reports selected WCAG rule violations in the browser console, including relevant snippets and suggested fixes.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Browser"
+      ],
+      "languages": "not verified",
+      "availability": "Research documentation; current download not independently verified",
+      "pricing": "not verified",
+      "license": "open source claimed by project; exact license not verified",
+      "type": "academic research"
+    }
   }
 ]
