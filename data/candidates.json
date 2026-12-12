@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.trestlelabs.com/",
+    "status": "under-review",
+    "reason": "Kibo official site confirms document access work; identify current product and platform.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/jellow-aac/Jellow-aacWebapp",
+    "status": "under-review",
+    "reason": "Academic web implementation described as under development; verify availability and license.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://tdil-dc.in/index.php?lang=en&option=com_vertical&parentid=85",
+    "status": "under-review",
+    "reason": "Institutional TTS catalog; verify individual products and support.",
+    "checked_on": "2026-12-12"
+  }
+]

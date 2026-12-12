@@ -1,0 +1,1737 @@
+{
+  "date": "2026-12-12",
+  "method": "GitHub repository search; results are unqualified and may include false positives. Profile results restricted to matching owner/repository name. Maintainer repositories excluded. Duplicates within this batch collapsed; reconcile with other queues before publication.",
+  "queries": [
+    {
+      "query": "India in:readme topic:accessibility",
+      "returned": 100
+    },
+    {
+      "query": "India in:readme topic:assistive-technology",
+      "returned": 49
+    },
+    {
+      "query": "India in:readme topic:a11y",
+      "returned": 17
+    }
+  ],
+  "unique_leads": 155,
+  "records": [
+    {
+      "url": "https://github.com/2020LM/FocusTimer",
+      "repository": "2020LM/FocusTimer",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aariz51/nirantar",
+      "repository": "aariz51/nirantar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aariz51/suno",
+      "repository": "aariz51/suno",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Adithya2369/AI-Vision-Assistant-for-the-Blind",
+      "repository": "Adithya2369/AI-Vision-Assistant-for-the-Blind",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Adithya2369/Voice-Guided-GPS-Navigation-for-the-Visually-Impaired",
+      "repository": "Adithya2369/Voice-Guided-GPS-Navigation-for-the-Visually-Impaired",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AdityaAero/betterchoice-india",
+      "repository": "AdityaAero/betterchoice-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aiswarya358/AI-Based-Adaptive-Dual-Mode-Assistive-Computer-Control-System",
+      "repository": "Aiswarya358/AI-Based-Adaptive-Dual-Mode-Assistive-Computer-Control-System",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Ajai8027/apex-restaurant-india",
+      "repository": "Ajai8027/apex-restaurant-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aniruddhaadak80/Folio-Motion",
+      "repository": "aniruddhaadak80/Folio-Motion",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Anjalihere/Smart-Navigation-Glasses-",
+      "repository": "Anjalihere/Smart-Navigation-Glasses-",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ankit2807-tech/bharat-evote",
+      "repository": "ankit2807-tech/bharat-evote",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/annmaryroy/Voice-Controlled-Wheelchair-Arduino",
+      "repository": "annmaryroy/Voice-Controlled-Wheelchair-Arduino",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ar3696233/SARA-AGENTIC-AI",
+      "repository": "ar3696233/SARA-AGENTIC-AI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/archangel2006/sahay",
+      "repository": "archangel2006/sahay",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AS24111995/LabourAdda-Final-Stable-Backup",
+      "repository": "AS24111995/LabourAdda-Final-Stable-Backup",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Ashwask/bhasha",
+      "repository": "Ashwask/bhasha",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/atuljha-tech/Braiile-Vision",
+      "repository": "atuljha-tech/Braiile-Vision",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AuvroIslam/Aster",
+      "repository": "AuvroIslam/Aster",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Avishkar74/boloshikayat",
+      "repository": "Avishkar74/boloshikayat",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AyushBinjola1/Swar-Setu",
+      "repository": "AyushBinjola1/Swar-Setu",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ayushrepos/portfolio",
+      "repository": "ayushrepos/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bishojbk/a11y-beast",
+      "repository": "bishojbk/a11y-beast",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bloo-berries/Library-of-the-Blind",
+      "repository": "bloo-berries/Library-of-the-Blind",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/BoujeeEnjinia1701/flexhand",
+      "repository": "BoujeeEnjinia1701/flexhand",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/BoujeeEnjinia1701/stepcue",
+      "repository": "BoujeeEnjinia1701/stepcue",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/BoujeeEnjinia1701/tremortrace",
+      "repository": "BoujeeEnjinia1701/tremortrace",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/byjoellobo/saybeam",
+      "repository": "byjoellobo/saybeam",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/catburglarX/catburglarx",
+      "repository": "catburglarX/catburglarx",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/cmonisha4723/onevoice-civic-compass",
+      "repository": "cmonisha4723/onevoice-civic-compass",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/codeandtheory/YCoreUI",
+      "repository": "codeandtheory/YCoreUI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": true,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/codevibe-technology/loader-101",
+      "repository": "codevibe-technology/loader-101",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/darayavahoush/manaslearning-platform",
+      "repository": "darayavahoush/manaslearning-platform",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Darshanpawar7/WisprCare",
+      "repository": "Darshanpawar7/WisprCare",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devtechedge/goodform-health",
+      "repository": "devtechedge/goodform-health",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DINESH-7S/dhruv-ai",
+      "repository": "DINESH-7S/dhruv-ai",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DivyanshParashar1/drishti",
+      "repository": "DivyanshParashar1/drishti",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dmjone/catalogue",
+      "repository": "dmjone/catalogue",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Draigger/HarmonyAssist",
+      "repository": "Draigger/HarmonyAssist",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ebxc-7s13/BenefitBridge",
+      "repository": "ebxc-7s13/BenefitBridge",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ecogetaway/sebi-regulated-entity-accessibility",
+      "repository": "ecogetaway/sebi-regulated-entity-accessibility",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology",
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ELARION12/airsathi",
+      "repository": "ELARION12/airsathi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/elevaredesigns/saathi",
+      "repository": "elevaredesigns/saathi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/FakeNMake/craft-check",
+      "repository": "FakeNMake/craft-check",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gauresh99/sakha-wheelchair",
+      "repository": "gauresh99/sakha-wheelchair",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gdr1999/gpay-india-accessibility-fix",
+      "repository": "gdr1999/gpay-india-accessibility-fix",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ghanap/dekho-ai",
+      "repository": "ghanap/dekho-ai",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Grecia1225/MiniProjectAndroidApp",
+      "repository": "Grecia1225/MiniProjectAndroidApp",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/HadrienGardeur/web-speech-recommended-voices",
+      "repository": "HadrienGardeur/web-speech-recommended-voices",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/harsh-pandhe/Mental-Health-Resource-Website",
+      "repository": "harsh-pandhe/Mental-Health-Resource-Website",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Harshit-Dhyani/ThreadZero",
+      "repository": "Harshit-Dhyani/ThreadZero",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/harshitraj0073-star/CENSUS-2027",
+      "repository": "harshitraj0073-star/CENSUS-2027",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/himanshu007-creator/ruko",
+      "repository": "himanshu007-creator/ruko",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/HobiqoraLabs/hobiui",
+      "repository": "HobiqoraLabs/hobiui",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Huzaifa23-cop/finger-mouse",
+      "repository": "Huzaifa23-cop/finger-mouse",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/i-akb25/akb-studio",
+      "repository": "i-akb25/akb-studio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/IIITH-Research/SignPlug",
+      "repository": "IIITH-Research/SignPlug",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ishangupta1412/BIS-AI-Saathi",
+      "repository": "ishangupta1412/BIS-AI-Saathi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itzPardhiv/BharatVoiceAI",
+      "repository": "itzPardhiv/BharatVoiceAI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itzsrv156/Voterflow-AI",
+      "repository": "itzsrv156/Voterflow-AI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jackzzzzx001-rgb/Access-India",
+      "repository": "jackzzzzx001-rgb/Access-India",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/JagarlamudiKarthikeyan/anvaya",
+      "repository": "JagarlamudiKarthikeyan/anvaya",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jaghathsarveshs/catch-app",
+      "repository": "jaghathsarveshs/catch-app",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/janapati2005/AI-Road-Crossing-Assistant",
+      "repository": "janapati2005/AI-Road-Crossing-Assistant",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/JayPokale/billsaathi",
+      "repository": "JayPokale/billsaathi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kabir-sinha/accessaudit-in",
+      "repository": "kabir-sinha/accessaudit-in",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/karteyareddy/signbridge-india",
+      "repository": "karteyareddy/signbridge-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kriticalflare/Spective_SIH_app",
+      "repository": "kriticalflare/Spective_SIH_app",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kruxarth/kaho",
+      "repository": "kruxarth/kaho",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/LalithaPamarthi/My-Saathi",
+      "repository": "LalithaPamarthi/My-Saathi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/LTPratham/neurostride",
+      "repository": "LTPratham/neurostride",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MahimaBhagwat/NetraSathi",
+      "repository": "MahimaBhagwat/NetraSathi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mantekio/syria-design-system",
+      "repository": "mantekio/syria-design-system",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/maruthirm333-prog/smart-blind-stick",
+      "repository": "maruthirm333-prog/smart-blind-stick",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mayankgoel214/Milestone",
+      "repository": "mayankgoel214/Milestone",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mishapatel2537/suraksha-ai",
+      "repository": "mishapatel2537/suraksha-ai",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mmerlyn/asl-translator",
+      "repository": "mmerlyn/asl-translator",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MohamedRizwan461/sign-language-eyewear",
+      "repository": "MohamedRizwan461/sign-language-eyewear",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MohamedRizwan461/smart-knee-actuator",
+      "repository": "MohamedRizwan461/smart-knee-actuator",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MSAbhishek22/ALERTBRIDGE",
+      "repository": "MSAbhishek22/ALERTBRIDGE",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mykulkarvt/KinGuard",
+      "repository": "mykulkarvt/KinGuard",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/namanofficial10/arduino-braille-character-txt-archive",
+      "repository": "namanofficial10/arduino-braille-character-txt-archive",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": true,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NarendraKoya999/My-Resume",
+      "repository": "NarendraKoya999/My-Resume",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nawangdorjay/voice-assistant-agent",
+      "repository": "nawangdorjay/voice-assistant-agent",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/neelsomani00/Sixth-Sense",
+      "repository": "neelsomani00/Sixth-Sense",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nihal1294/india-public-record-finder",
+      "repository": "nihal1294/india-public-record-finder",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Nischeychawla/visionpay",
+      "repository": "Nischeychawla/visionpay",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nurullahokuslukk-hub/surfacely",
+      "repository": "nurullahokuslukk-hub/surfacely",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pankuprudhviraju1/fermor-homepage-assignment",
+      "repository": "pankuprudhviraju1/fermor-homepage-assignment",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PoeticKiler/HockEye",
+      "repository": "PoeticKiler/HockEye",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PranavGupta1406/Voice-FIR",
+      "repository": "PranavGupta1406/Voice-FIR",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pranavk429/clicky",
+      "repository": "pranavk429/clicky",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Prashant-thakur77/AccessCast",
+      "repository": "Prashant-thakur77/AccessCast",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Prashant-thakur77/pehchaan",
+      "repository": "Prashant-thakur77/pehchaan",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prathamhanda/Umeed-VR",
+      "repository": "prathamhanda/Umeed-VR",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Princy-y/Journey_of_Elections",
+      "repository": "Princy-y/Journey_of_Elections",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ProjectSidewalk/SidewalkWebpage",
+      "repository": "ProjectSidewalk/SidewalkWebpage",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "develop",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PShiw/airpods-hearing-aid-enabler",
+      "repository": "PShiw/airpods-hearing-aid-enabler",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/qeetgroup/qeetrix-react",
+      "repository": "qeetgroup/qeetrix-react",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajput20200/aurasafe-india",
+      "repository": "rajput20200/aurasafe-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rehaancubess/callassist-india",
+      "repository": "rehaancubess/callassist-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rishi919-rgb/Drishti",
+      "repository": "rishi919-rgb/Drishti",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RootArchitect-UNDC/Universal-Non-Destruction-Constraint-UNDC",
+      "repository": "RootArchitect-UNDC/Universal-Non-Destruction-Constraint-UNDC",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rrushikeshp89/rrushikeshp89",
+      "repository": "rrushikeshp89/rrushikeshp89",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Rudra-Attri-Pandey/NeuroSign-HMI",
+      "repository": "Rudra-Attri-Pandey/NeuroSign-HMI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/saisurya98/Interpreter_for_differently_abled",
+      "repository": "saisurya98/Interpreter_for_differently_abled",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SaitirthaBehera/AccessTwin",
+      "repository": "SaitirthaBehera/AccessTwin",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SamarthKale5556/Internship-workflow",
+      "repository": "SamarthKale5556/Internship-workflow",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Samraddhi24/NeuraDem",
+      "repository": "Samraddhi24/NeuraDem",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sandeep-miriyala/yuktai",
+      "repository": "sandeep-miriyala/yuktai",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sanjay-n-01/probable-eureka",
+      "repository": "sanjay-n-01/probable-eureka",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sanjays2402/elder-notes",
+      "repository": "Sanjays2402/elder-notes",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SanskrutiKulkarni-97/smart-assistive-goggles",
+      "repository": "SanskrutiKulkarni-97/smart-assistive-goggles",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/satish888/SilentAssist",
+      "repository": "satish888/SilentAssist",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/selva-009/aegis",
+      "repository": "selva-009/aegis",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SelvakumarG-nvda/ClipMaster",
+      "repository": "SelvakumarG-nvda/ClipMaster",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shankulkarni/react-native-country-state-city-picker",
+      "repository": "Shankulkarni/react-native-country-state-city-picker",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sharvesh-B3/NeuroSetu-Care",
+      "repository": "Sharvesh-B3/NeuroSetu-Care",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sharyu27/NirbhayPay",
+      "repository": "Sharyu27/NirbhayPay",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shiva16/Adam-EEG",
+      "repository": "shiva16/Adam-EEG",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ShivaniGuruNaik/Smart-Reader-For-Visually-Impaired",
+      "repository": "ShivaniGuruNaik/Smart-Reader-For-Visually-Impaired",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shreekumar-Shah-AICTE/Antariksh-Mausam",
+      "repository": "Shreekumar-Shah-AICTE/Antariksh-Mausam",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shubhsaxena2020/disha-voice",
+      "repository": "shubhsaxena2020/disha-voice",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ShunyaPulse/SaralGati",
+      "repository": "ShunyaPulse/SaralGati",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/siddhant-pardeshi/india-helpline",
+      "repository": "siddhant-pardeshi/india-helpline",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SiddheshKukade/nearby-accessible-places",
+      "repository": "SiddheshKukade/nearby-accessible-places",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sohini-xp/Audio-to-ISL-Translator",
+      "repository": "sohini-xp/Audio-to-ISL-Translator",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/somansinghal/legalLensAI",
+      "repository": "somansinghal/legalLensAI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/someoneornobody-star/Metaman-dhyaan",
+      "repository": "someoneornobody-star/Metaman-dhyaan",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sowdeshwar-99/smart-glass-assistive-vision",
+      "repository": "Sowdeshwar-99/smart-glass-assistive-vision",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SreeHarshaKuragayala/Smart-Reader-For-Visually-Impaired",
+      "repository": "SreeHarshaKuragayala/Smart-Reader-For-Visually-Impaired",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SukritiTkr/voxshield",
+      "repository": "SukritiTkr/voxshield",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology",
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/supremeinferno/Drishti-AI",
+      "repository": "supremeinferno/Drishti-AI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/survivepathuri/thodu-tv",
+      "repository": "survivepathuri/thodu-tv",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Surya-Hariharan/Hand-Gesture-Driven-Speech-Aid-for-Mute-Individuals",
+      "repository": "Surya-Hariharan/Hand-Gesture-Driven-Speech-Aid-for-Mute-Individuals",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/t12t/a11y-meetups",
+      "repository": "t12t/a11y-meetups",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tanujrajputdev/shopify-theme-audit-skill",
+      "repository": "tanujrajputdev/shopify-theme-audit-skill",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/taraksh01/wisper",
+      "repository": "taraksh01/wisper",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/teamnebula-ai/access-atlas",
+      "repository": "teamnebula-ai/access-atlas",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/TechnoDream956/indian-sign-language-recognition",
+      "repository": "TechnoDream956/indian-sign-language-recognition",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tejash-jl/dbim-validator",
+      "repository": "tejash-jl/dbim-validator",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/theJayTea/Bliss-AI-Hackathon-Web-Prototype-",
+      "repository": "theJayTea/Bliss-AI-Hackathon-Web-Prototype-",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thrishalshett/Blind_Voting_System",
+      "repository": "thrishalshett/Blind_Voting_System",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Tribal-Chief-001/defcon",
+      "repository": "Tribal-Chief-001/defcon",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/udayalawa/trackstudio",
+      "repository": "udayalawa/trackstudio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/uhallolabs/uhallo-accessibility-index",
+      "repository": "uhallolabs/uhallo-accessibility-index",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ujjwalks96/regional-health-accessibility-india",
+      "repository": "ujjwalks96/regional-health-accessibility-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/varunjarwani-max/alexander-os-v2",
+      "repository": "varunjarwani-max/alexander-os-v2",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vedant7007/nirvaachan-ai",
+      "repository": "vedant7007/nirvaachan-ai",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vedantpathare/vedantpathare",
+      "repository": "vedantpathare/vedantpathare",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:assistive-technology"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/VishwakarmaVaibhav/Vaani-signlang-dataset",
+      "repository": "VishwakarmaVaibhav/Vaani-signlang-dataset",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/xIBBAx/clayvoyant",
+      "repository": "xIBBAx/clayvoyant",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Yashraj00700/indian-gov-ui-skills",
+      "repository": "Yashraj00700/indian-gov-ui-skills",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility",
+        "India in:readme topic:a11y"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Yashraj00700/lekhak",
+      "repository": "Yashraj00700/lekhak",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/YASHWANTHSANJAI/SCAMSHIELD",
+      "repository": "YASHWANTHSANJAI/SCAMSHIELD",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Yohangala/SIH2023",
+      "repository": "Yohangala/SIH2023",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:accessibility"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    }
+  ]
+}
