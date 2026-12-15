@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "status": "documented",
+  "records": [
+    {
+      "url": "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+      "status": "qualified",
+      "evidence": [
+        "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+        "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi"
+      ],
+      "limitations": {
+        "platforms": [
+          "Chrome"
+        ],
+        "languages": "English",
+        "availability": "Chrome Web Store listing",
+        "pricing": "not verified",
+        "license": "not verified",
+        "type": "government institution software; automated testing not compliance certification"
+      }
+    },
+    {
+      "url": "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+      "status": "qualified",
+      "evidence": [
+        "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+        "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif"
+      ],
+      "limitations": {
+        "platforms": [
+          "Chrome"
+        ],
+        "languages": "English",
+        "availability": "Chrome Web Store listing",
+        "pricing": "not verified",
+        "license": "not verified",
+        "type": "independent software; automated testing not compliance certification"
+      }
+    },
+    {
+      "url": "https://sites.google.com/iittp.ac.in/waccess",
+      "status": "qualified",
+      "evidence": [
+        "https://sites.google.com/iittp.ac.in/waccess",
+        "https://sites.google.com/iittp.ac.in/waccess"
+      ],
+      "limitations": {
+        "platforms": [
+          "Browser"
+        ],
+        "languages": "not verified",
+        "availability": "Research documentation; current download not independently verified",
+        "pricing": "not verified",
+        "license": "open source claimed by project; exact license not verified",
+        "type": "academic research"
+      }
+    }
+  ]
+}

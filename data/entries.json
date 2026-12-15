@@ -1,0 +1,149 @@
+[
+  {
+    "name": "SmartCane",
+    "category": "Assistive hardware and software",
+    "url": "https://assistech.iitd.ac.in/smartcane.php",
+    "primary_source": "https://assistech.iitd.ac.in/smartcane.php",
+    "affiliation_source": "https://sit.iitd.ac.in/impact/assistech/",
+    "affiliation_evidence": "IIT Delhi Assistech developed the device with Indian partners.",
+    "description": "Electronic attachment to a white cane designed to signal obstacles above ground level.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Dedicated hardware"
+      ],
+      "languages": "not verified",
+      "availability": "Product documented; current stock not verified",
+      "pricing": "not verified",
+      "license": "not verified",
+      "type": "academic / commercialized hardware"
+    }
+  },
+  {
+    "name": "OnBoard",
+    "category": "Assistive hardware and software",
+    "url": "https://assistech.iitd.ac.in/onboard.php",
+    "primary_source": "https://assistech.iitd.ac.in/onboard.php",
+    "affiliation_source": "https://sit.iitd.ac.in/impact/assistech/",
+    "affiliation_evidence": "IIT Delhi Assistech project.",
+    "description": "Bus identification system that uses a user-triggered audio cue to help locate the vehicle door.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Dedicated hardware"
+      ],
+      "languages": "not verified",
+      "availability": "Deployment availability not verified",
+      "pricing": "not verified",
+      "license": "not verified",
+      "type": "academic hardware"
+    }
+  },
+  {
+    "name": "Jellow",
+    "category": "Communication aids",
+    "url": "https://www.jellow.org/",
+    "primary_source": "https://www.jellow.org/",
+    "affiliation_source": "https://rnd.iitb.ac.in/node/2736",
+    "affiliation_evidence": "IIT Bombay institutional page identifies the Jellow project.",
+    "description": "Icon-based augmentative and alternative communication tools, with several product variants.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Android (Basic)"
+      ],
+      "languages": "Multilingual; variants differ",
+      "availability": "Basic freely downloadable per IIT Bombay",
+      "pricing": "Basic free per IIT Bombay; other variants not verified",
+      "license": "not verified",
+      "type": "academic / distributed software"
+    }
+  },
+  {
+    "name": "Avaz AAC",
+    "category": "Communication aids",
+    "url": "https://www.avazapp.com/",
+    "primary_source": "https://www.avazapp.com/",
+    "affiliation_source": "https://www.avazapp.com/about-us/",
+    "affiliation_evidence": "Official history identifies IIT Madras alumni and incubation.",
+    "description": "Picture- and text-based communication application with published help resources.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "iOS"
+      ],
+      "languages": "Varies by edition; verify before purchase",
+      "availability": "Official site links App Store",
+      "pricing": "Commercial; current amount not verified",
+      "license": "proprietary",
+      "type": "commercial software"
+    }
+  },
+  {
+    "name": "SATYA",
+    "category": "Accessibility testing",
+    "url": "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+    "primary_source": "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+    "affiliation_source": "https://chromewebstore.google.com/detail/satya-smart-accessibility/fcnoiiboceamkmiedeonedolgophnlgi",
+    "affiliation_evidence": "Chrome Web Store identifies provider as C-DAC Mumbai.",
+    "description": "Browser extension that scans individual pages or samples multiple URLs and reports detected accessibility issues with remediation references.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Chrome"
+      ],
+      "languages": "English",
+      "availability": "Chrome Web Store listing",
+      "pricing": "not verified",
+      "license": "not verified",
+      "type": "government institution software; automated testing not compliance certification"
+    }
+  },
+  {
+    "name": "AMASAMYA",
+    "category": "Accessibility testing",
+    "url": "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+    "primary_source": "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+    "affiliation_source": "https://chromewebstore.google.com/detail/amasamya-accessibility-au/blnfmiipkccpggpinjofhhglfcgglbif",
+    "affiliation_evidence": "Developer's public listing identifies Chennai, India.",
+    "description": "Browser audit extension with keyboard-oriented interface and comparisons of findings across audits.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Chrome"
+      ],
+      "languages": "English",
+      "availability": "Chrome Web Store listing",
+      "pricing": "not verified",
+      "license": "not verified",
+      "type": "independent software; automated testing not compliance certification"
+    }
+  },
+  {
+    "name": "WAccess",
+    "category": "Accessibility testing",
+    "url": "https://sites.google.com/iittp.ac.in/waccess",
+    "primary_source": "https://sites.google.com/iittp.ac.in/waccess",
+    "affiliation_source": "https://sites.google.com/iittp.ac.in/waccess",
+    "affiliation_evidence": "Project page hosted on IIT Tirupati institutional domain.",
+    "description": "Research tool that reports selected WCAG rule violations in the browser console, including relevant snippets and suggested fixes.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Browser"
+      ],
+      "languages": "not verified",
+      "availability": "Research documentation; current download not independently verified",
+      "pricing": "not verified",
+      "license": "open source claimed by project; exact license not verified",
+      "type": "academic research"
+    }
+  }
+]
