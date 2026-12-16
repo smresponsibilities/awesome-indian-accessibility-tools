@@ -274,5 +274,11 @@
     "status": "requires-manual-verification",
     "reason": "Web accessibility extension aimed at deaf/hard-of-hearing users and Indian Sign Language learners; supports hover/selection/context-menu lookup, ISL avatar video, English meaning and Hindi translation. Implementation and Manifest V3 structure are documented, but no explicit license was found in the inspected root and creator India affiliation is unresolved; CDAC API provenance/availability, privacy, all-sites injection and real-browser accessibility behavior need manual verification; candidate only.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/tarun-km/indic-voice",
+    "status": "requires-manual-verification",
+    "reason": "MIT-licensed proposed Android TextToSpeech/Recognition service focused on offline Indian-language voices, Hindi-English code-mix handling and screen-reader use, with documented targets for TalkBack, blind users and other speech/accessibility needs. README currently describes a Build-stage design and planned v1 rather than demonstrated production implementation; creator India affiliation and actual Android implementation/runtime evidence remain unresolved. Keep as research lead only until code and affiliation are verified.",
+    "checked_on": "2026-12-16"
   }
 ]
