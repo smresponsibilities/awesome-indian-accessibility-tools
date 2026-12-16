@@ -142,5 +142,23 @@
     "status": "under-review",
     "reason": "LIOS OCR and low-vision text reader from Kerala-based Zendalona nonprofit. Source https://github.com/zendalona/lios, package documentation https://manpages.ubuntu.com/manpages/resolute/man1/lios.1.html, affiliation and accessibility intended use https://solve.mit.edu/solutions/89409. Supports scanner/camera/PDF/image OCR, text highlighting and speech conversion; verify keyboard/screen-reader behavior, current language packs, privacy, installation and consent; no compliance claim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/world-map-explorer-v2",
+    "status": "under-review",
+    "reason": "AGPL-3.0 educational accessible map explorer; keyboard navigation, spoken announcements and search. Live manual https://map.zendalona.com/src/pages/user-guide/index.html. Kerala nonprofit affiliation https://zendalona.com/privacy-policy/. Verify map data dependencies, IP geolocation privacy, screen-reader interoperability and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/ibus-braille",
+    "status": "under-review",
+    "reason": "GPL-2.0 Braille keyboard input engine for Linux IBus. Debian stable package https://packages.debian.org/en/trixie/ibus-braille and user documentation https://zendalona.com/project/ibus-user-guide/. India affiliation https://zendalona.com/about-us/. Verify contracted Braille tables, language coverage and actual installation; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/z.WebKeyBind",
+    "status": "under-review",
+    "reason": "Keyboard shortcuts for clickable page elements, accessibility-focused Firefox extension https://addons.mozilla.org/en-US/firefox/addon/z-webkeybind/. India affiliation https://zendalona.com/privacy-policy/. Store main page GPL-2.0-only but version history https://addons.mozilla.org/en-CA/firefox/addon/z-webkeybind/versions/ says All Rights Reserved; licensing discrepancy unresolved. Required all-site access; no collection declared, not tested. Verify screen-reader behavior, permissions and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
