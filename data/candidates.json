@@ -268,5 +268,11 @@
     "status": "requires-manual-verification",
     "reason": "1 GitHub star verified 2026-12-16; GPL-3.0, archived non-fork Windows Kannada phonetic keyboard layout. README explicitly says it was developed by visually impaired individuals to improve Kannada typing accessibility and discusses NVDA compatibility limitations that motivated the work. Repository contains the KLC layout, generated output, manual and installation instructions. Creator/organization India affiliation is not independently established by the repository evidence, and the project is archived; installer provenance, current Windows compatibility, screen-reader behavior and maintainer consent remain unverified. Research lead only; no admission without affiliation evidence and owner approval.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/akash7269/ISLSpaces-Indian-Sign-Language-Extension",
+    "status": "requires-manual-verification",
+    "reason": "Web accessibility extension aimed at deaf/hard-of-hearing users and Indian Sign Language learners; supports hover/selection/context-menu lookup, ISL avatar video, English meaning and Hindi translation. Implementation and Manifest V3 structure are documented, but no explicit license was found in the inspected root and creator India affiliation is unresolved; CDAC API provenance/availability, privacy, all-sites injection and real-browser accessibility behavior need manual verification; candidate only.",
+    "checked_on": "2026-12-16"
   }
 ]
