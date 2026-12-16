@@ -166,5 +166,23 @@
     "status": "under-review",
     "reason": "MIT Indic text-to-speech web application intended for blind/low-vision students; explicit Bengaluru affiliation https://github.com/Danush-Aries. Default mock engine only produces tones; optional real AI4Bharat engine requires model download. Do not represent prototype as verified functioning speech tool; audit accessibility, model licenses, real speech quality and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.islrtc",
+    "status": "under-review",
+    "reason": "Sign Learn Indian Sign Language dictionary, government ISLRTC Android app and iOS https://apps.apple.com/in/app/sign-learn/id1644466408. Official homepage https://islrtc.nic.in/ links Android app; July 15 2026 technical issue notice https://islrtc.nic.in/important-notice-technical-issues-resolve-islrtc-sign-learn-app-isl-dictionary/ corroborates ongoing support. Older FAQ contradicts current app availability; prioritize current store and notice. Verify playback, accessibility, privacy, pricing and consent; not runtime-tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cure.org.in/dr-virendra-kumar-launches-canary-an-innovative-indoor-navigation-app-by-cure-india-and-maitreyi-college/",
+    "status": "under-review",
+    "reason": "Canary indoor navigation application developed by CURE India and Maitreyi College, launched October 1 2024 at PDUNIPPD New Delhi according to partner source. Related 2026 SUGAM accessible mobility project https://www.cure.org.in/sugam-transforming-everyday-transit-through-inclusive-technology/; hold as one project-family lead until relationship, distinct deployments and app availability verified. SUGAM help page https://sugamnavigation.com/help.html indexed but direct fetch failed. No navigation accuracy or safety claims; verify coverage, current platform, pricing, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.cdac.isl_hindi",
+    "status": "under-review",
+    "reason": "ISL Dictionary Hindi, video-based general sign language dictionary Android app; store credits FDMSE at RKMVU Coimbatore and C-DAC Hyderabad with CBM India Trust support, and describes translation in 11 Indian languages. Separate publisher/project from ISLRTC Sign Learn; verify language-specific app availability, current institutional corroboration, pricing, accessibility, maintenance and consent. No runtime test.",
+    "checked_on": "2026-12-16"
   }
 ]
