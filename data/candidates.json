@@ -52,5 +52,11 @@
     "status": "under-review",
     "reason": "IIT Delhi OnBoard: user-triggered bus identification and homing system, documented by institutional project page. Deployment requires compatible bus infrastructure; current participating cities, availability, price and consent unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://inclusivestem.org/",
+    "status": "under-review",
+    "reason": "I-Stem Nclude accessible information and career platform, offered on web, WhatsApp and IVR; official site identifies Indian disability-led organization and documents deployment updates through November 2026. Privacy terms https://inclusivestem.org/privacyandtermsofservice describe uploaded content handling. Verify specific service availability, pricing, language, retention practices and consent; no clinical claims.",
+    "checked_on": "2026-12-16"
   }
 ]
