@@ -136,5 +136,11 @@
     "status": "under-review",
     "reason": "YD One ultralight active manual wheelchair developed at IIT Madras R2D2 and manufactured by Thryv Mobility https://www.thryvmobility.com/ydone. Government launch announcement 2025-07-16 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145392&lang=2&reg=48 and IIT Madras documents delivery of first 25 units to Army Hospital on 2026-06-22 https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-hands-over-first-25-indigenously-developed. Verify retail pricing, fitting, availability, service and consent; no efficacy claim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/lios",
+    "status": "under-review",
+    "reason": "LIOS OCR and low-vision text reader from Kerala-based Zendalona nonprofit. Source https://github.com/zendalona/lios, package documentation https://manpages.ubuntu.com/manpages/resolute/man1/lios.1.html, affiliation and accessibility intended use https://solve.mit.edu/solutions/89409. Supports scanner/camera/PDF/image OCR, text highlighting and speech conversion; verify keyboard/screen-reader behavior, current language packs, privacy, installation and consent; no compliance claim.",
+    "checked_on": "2026-12-16"
   }
 ]
