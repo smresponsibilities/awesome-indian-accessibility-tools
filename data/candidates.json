@@ -16,5 +16,17 @@
     "status": "under-review",
     "reason": "Institutional TTS catalog; verify individual products and support.",
     "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://blimey.live/",
+    "status": "under-review",
+    "reason": "Blimey: screen-reader-based computer literacy learning tool, successor to EYE, official installation guide and EnAble India evidence https://www.enableindia.org/platforms/blimey/ . Verify supported platforms and current accessibility and license details. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.fossunited.org/hack/fosshack26/p/fn8vbr3o1n",
+    "status": "under-review",
+    "reason": "EyeComm: open-source vision-based hands-free communication research prototype from FOSS Hack. Verify canonical source, license, Indian affiliation and usable release; no efficacy claim. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
   }
 ]
