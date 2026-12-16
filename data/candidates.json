@@ -40,5 +40,17 @@
     "status": "under-review",
     "reason": "IIT Madras Speech Technology Consortium Indic TTS research code for disability aids and other uses. Official README identifies institution; verify license, accessible end-user deployment, language models, current maintenance and consent. Academic rather than certified assistive application.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/smartcane.php",
+    "status": "under-review",
+    "reason": "IIT Delhi SmartCane: electronic obstacle-sensing assistive cane attachment; official project documentation establishes India affiliation. Verify current retail availability, price, service, intended use and consent; no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/onboard.php",
+    "status": "under-review",
+    "reason": "IIT Delhi OnBoard: user-triggered bus identification and homing system, documented by institutional project page. Deployment requires compatible bus infrastructure; current participating cities, availability, price and consent unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
