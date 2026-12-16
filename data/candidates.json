@@ -100,5 +100,11 @@
     "status": "under-review",
     "reason": "Live remote Indian Sign Language interpretation service; official government directory https://depwd.gov.in/en/hearing-impairment/ and Android https://play.google.com/store/apps/details?id=com.signable.user and iOS https://apps.apple.com/in/app/signable/id6477518760. Vendor describes free service for eligible individuals via VOSAP partnership https://signable.live/for-individuals-communicate-with-the-deaf/. Verify current eligibility, hours, pricing, video privacy and consent; no efficacy claim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://guidelines.india.gov.in/activity/sugamyaweb-empowering-digital-accessibility-across-india/",
+    "status": "under-review",
+    "reason": "SugamyaWeb accessibility testing/remediation platform, official Indian government GIGW source documents deployment since December 2022 and government department use. Distinct from Sugamya Bharat reporting app. Verify direct access, public availability, licensing, supported checks, pricing and consent; do not treat automated checks or government-reported outcomes as certification.",
+    "checked_on": "2026-12-16"
   }
 ]
