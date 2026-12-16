@@ -305,5 +305,11 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later Windows document reader built for blind, low-vision and sighted users. It exposes PDF/Word/RTF/HTML/image text through native controls for NVDA, JAWS and Narrator, supports offline/optional online OCR for Indian scripts, Bharati braille/BRF output, keyboard navigation and signed releases. Privacy and signing policies are documented. Computer-access India affiliation still needs independent confirmation, and OCR accuracy claims plus current assistive-tech behavior require hands-on review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/Sulekhanee-Native-Keyboard",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0-or-later Windows keyboard suite for 13 Indian languages, with editable layouts, a bundled editor, old-font Unicode conversion and NVDA-announced typing. The repository documents source builds, GitHub Actions/SignPath signing and an offline privacy policy stating typed text is neither stored nor sent. Computer-access India affiliation still needs independent confirmation and current NVDA/Windows behavior needs hands-on verification.",
+    "checked_on": "2026-12-16"
   }
 ]
