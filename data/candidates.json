@@ -280,5 +280,11 @@
     "status": "requires-manual-verification",
     "reason": "MIT-licensed proposed Android TextToSpeech/Recognition service focused on offline Indian-language voices, Hindi-English code-mix handling and screen-reader use, with documented targets for TalkBack, blind users and other speech/accessibility needs. README currently describes a Build-stage design and planned v1 rather than demonstrated production implementation; creator India affiliation and actual Android implementation/runtime evidence remain unresolved. Keep as research lead only until code and affiliation are verified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/Accessible-REAPER-Plugins",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0-or-later REAPER plugin collection designed for full keyboard use with NVDA or JAWS. It ships 17 audio effects, music tools, documentation, source generators and release packaging. Accessibility purpose and implementation are explicit; author/organization India affiliation still needs independent confirmation, and current REAPER/NVDA/JAWS behavior needs hands-on verification before admission.",
+    "checked_on": "2026-12-16"
   }
 ]
