@@ -287,5 +287,17 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later REAPER plugin collection designed for full keyboard use with NVDA or JAWS. It ships 17 audio effects, music tools, documentation, source generators and release packaging. Accessibility purpose and implementation are explicit; author/organization India affiliation still needs independent confirmation, and current REAPER/NVDA/JAWS behavior needs hands-on verification before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/DevGurav/pahunch",
+    "status": "requires-manual-verification",
+    "reason": "MIT accessibility-audit tool for Indian citizen-service portals. Uses Playwright and axe-core to test task-level CAPTCHA alternatives, keyboard access, accessible names, language markup and scanned PDFs, and stores dated evidence. README is careful that automated checks are not screen-reader-user testing. Creator India affiliation still needs independent confirmation; live-site reproducibility and legal/operational assumptions remain manual gates.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/LaTeX-Builder",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0 Windows LaTeX editor/checker/builder explicitly designed for blind and sighted users. It documents screen-reader-friendly workflows, keyboard operation, accessible page/font explanations, Indian-language templates and fixes for Indian keyboard AltGr conflicts. Implementation is substantial, but author/organization India affiliation still needs independent confirmation and current NVDA/JAWS plus installer behavior requires hands-on verification.",
+    "checked_on": "2026-12-16"
   }
 ]
