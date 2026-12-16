@@ -28,5 +28,17 @@
     "status": "under-review",
     "reason": "EyeComm: open-source vision-based hands-free communication research prototype from FOSS Hack. Verify canonical source, license, Indian affiliation and usable release; no efficacy claim. New research lead only; no outreach authorized.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://sit.iitd.ac.in/impact/assistech/",
+    "status": "under-review",
+    "reason": "IIT Delhi RAVI (Reading Assistant for Visually Impaired): official institutional account documents conversion of STEM PDF equations, tables and diagrams into screen-reader-compatible formats. Academic tool; direct deployment, platform, languages, pricing, availability and consent need verification. No clinical/compliance claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smtiitm/Fastspeech2_HS",
+    "status": "under-review",
+    "reason": "IIT Madras Speech Technology Consortium Indic TTS research code for disability aids and other uses. Official README identifies institution; verify license, accessible end-user deployment, language models, current maintenance and consent. Academic rather than certified assistive application.",
+    "checked_on": "2026-12-16"
   }
 ]
