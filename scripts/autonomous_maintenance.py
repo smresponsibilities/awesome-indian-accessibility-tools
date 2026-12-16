@@ -247,7 +247,10 @@ def main():
                           os.getenv("GITHUB_REPOSITORY", ""))
     if args.probe:
         report["live_probes"] = {}
-        result, data = monitor.api("/repos/octocat/Hello-World")
+        # Use a fresh monitor: a prior search 403/429 can set api_blocked,
+        # which must not silently skip the independent GitHub health probe.
+        probe_monitor = Monitor({}, os.getenv("GITHUB_TOKEN", ""), fetch=request)
+        result, data = probe_monitor.api("/repos/octocat/Hello-World")
         report["live_probes"]["github"] = dict(result, metadata=data)
         for kind, url in (
             ("npm", "https://registry.npmjs.org/is-number/latest"),
