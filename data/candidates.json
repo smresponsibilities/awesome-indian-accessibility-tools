@@ -250,5 +250,11 @@
     "status": "requires-manual-verification",
     "reason": "MIT multilingual Chrome extension for older adults; README, LICENSE, extension manifest and FastAPI backend directly reviewed 2026-12-16. Hindi/Kannada/English explanations, speech, family help and consent flow are relevant to digital/cognitive accessibility; the wHACKiest 2026 Bengaluru finalist claim is project-reported. Important blocker: backend/app/main.py currently allows CORS from every origin and comments that production deployment must lock it down. Privacy filters redact sensitive-looking text by patterns but cannot guarantee removal of all personal data. Optional hosted AI, voice and AWS DynamoDB create external data flows; local Ollama/offline mode is described. Not clinically validated or a certified assistive tool. Require backend hardening, privacy threat model, false-positive/negative assessment, keyboard/screen-reader/older-user testing and maintainers' permission. No runtime or user testing.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/piyushkataria0403-ctrl/isl-connect",
+    "status": "under-review",
+    "reason": "MIT-licensed early-stage accessibility prototype exploring Indian Sign Language and spoken-language communication. Maintainer's public GitHub profile identifies Piyush Kataria as a postgraduate student at India's National Forensic Sciences University: https://github.com/piyushkataria0403-ctrl/piyushkataria0403-ctrl. README documents webcam hand-landmark visualization with MediaPipe/OpenCV, opt-in online Google speech transcription, basic CLI tests, and planned but not yet delivered ISL dataset/recognition work. Critical boundary: maintainer explicitly says this is NOT an ISL translator and 31 manual recognition checks are functional checks, not recognition accuracy. Model checksums not independently verified; speech mode sends audio externally after consent. No interpreter replacement or high-stakes communication claim. User/community validation, accessible UX review, data consent, security and real signer evaluation remain open.",
+    "checked_on": "2026-12-16"
   }
 ]
