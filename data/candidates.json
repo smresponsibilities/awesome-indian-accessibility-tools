@@ -70,5 +70,17 @@
     "status": "under-review",
     "reason": "IIT Delhi Centre of Excellence in Tactile Graphics and Raised Lines Foundation: tactile educational graphics including NCERT modules. Academic/assistive educational resource; check current ordering, formats, costs and consent; no effectiveness claim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.avazapp.com/products/avaz-aac-app/",
+    "status": "under-review",
+    "reason": "Commercial picture/text AAC app for iPad and Android, regional vocabulary and two-week trial. IIT Madras origins documented https://acr.iitm.ac.in/ajit-narayanan-founder-ceo-of-invention-labs/ and https://www.avazapp.com/about-us/; now part of PRC-Saltillo. Current India price did not load; verify edition/languages, privacy and consent, no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.indiascienceandtechnology.gov.in/technologies/tactopus",
+    "status": "under-review",
+    "reason": "Tactopus tactile books, cards, games and companion audio app; government ISTI portal identifies Social Alpha incubation and inclusive education purpose. Historical product evidence; current app availability, vendor status, pricing and consent unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
