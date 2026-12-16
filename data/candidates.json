@@ -244,5 +244,11 @@
     "status": "under-review",
     "reason": "MIT licensed local clay-animation filmmaking tool; README inspected 2026-12-16 documents text-authored scenes, offline rendering and anti-scam educational use, including docs/INDIA.md. Accessibility benefit (multilingual anti-fraud awareness) is only a potential use, not demonstrated assistive technology. Creator India affiliation unverified; review actual sample output, subtitles/audio accessibility, third-party dependencies, copyright and consent. Not admitted.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/A-shlesh/Nudi",
+    "status": "under-review",
+    "reason": "MIT-licensed multilingual browser helper for older adults, direct README and manifest reviewed 2026-12-16. Kannada, Hindi and English; plain-language page explanation, read-aloud/voice commands, scam-warning explanations, family-assisted decisions and explicit elder approval. Project was a finalist at Bengaluru's wHACKiest 2026. Potential cognitive/digital accessibility utility, but not validated assistive technology or a clinically tested protection tool. Hosted mode can use AWS DynamoDB and third-party AI/voice providers; local mode described with SQLite/Ollama/offline rules. Verify actual accessibility with older users, screen readers, keyboard-only flows, consent, privacy, data retention, backend security and false-positive/false-negative behavior. No user testing or payment safety claims.",
+    "checked_on": "2026-12-16"
   }
 ]
