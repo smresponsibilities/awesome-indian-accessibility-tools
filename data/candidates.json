@@ -262,5 +262,11 @@
     "status": "under-review",
     "reason": "Research candidate only; no maintainer permission or directory-owner approval. India provenance is supported by the official team/about page and an independent New Delhi company listing. Official site reports 107 courses, 194 reading companions, 135 games, 84 handouts and 37 free studios, with English, Hindi, Tamil, Bengali, Telugu and Marathi availability (checked 2026-12-16); repo README counts are older snapshots. Source: https://www.impactmojo.in/about.html and team/press kit https://www.impactmojo.in/impactmojo_presskit. Dual licence: source code MIT; educational materials CC BY-NC-ND 4.0. Do not republish/mirror the educational content. Accessibility status must not be overstated: official statement says PARTIALLY CONFORMANT to WCAG 2.1 AA; automated axe-core and pa11y-ci cover selected pages, with manual keyboard/screen-reader checks during major launches. Known gaps include native HTML slide decks, some lexicon pages, canvas-based games/labs and external widgets. See https://www.impactmojo.in/accessibility and https://www.impactmojo.in/transparency.html. This is a promising accessible-education platform, not an independent accessibility certification. Verify actual screen-reader and keyboard flows, current language coverage, content freshness and third-party rights. No runtime audit or reproductions performed. Consent remains mandatory before listing.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/SulekhaneeNativeKeyboareLayout",
+    "status": "requires-manual-verification",
+    "reason": "1 GitHub star verified 2026-12-16; GPL-3.0, archived non-fork Windows Kannada phonetic keyboard layout. README explicitly says it was developed by visually impaired individuals to improve Kannada typing accessibility and discusses NVDA compatibility limitations that motivated the work. Repository contains the KLC layout, generated output, manual and installation instructions. Creator/organization India affiliation is not independently established by the repository evidence, and the project is archived; installer provenance, current Windows compatibility, screen-reader behavior and maintainer consent remain unverified. Research lead only; no admission without affiliation evidence and owner approval.",
+    "checked_on": "2026-12-16"
   }
 ]
