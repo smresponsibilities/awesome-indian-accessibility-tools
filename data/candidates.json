@@ -106,5 +106,11 @@
     "status": "under-review",
     "reason": "SugamyaWeb accessibility testing/remediation platform, official Indian government GIGW source documents deployment since December 2022 and government department use. Distinct from Sugamya Bharat reporting app. Verify direct access, public availability, licensing, supported checks, pricing and consent; do not treat automated checks or government-reported outcomes as certification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sugamyapustakalaya.org.in/gettingStartedLink.action",
+    "status": "under-review",
+    "reason": "Sugamya Pustakalaya Indian accessible digital library, official documentation describes integration with Bookshare and registration via DAISY Forum of India member organizations; catalogue open to browse but downloads restricted to eligible print-disabled users. Formats include DAISY, EPUB and BRF per official FAQ. Verify current membership costs, language coverage, accessibility and consent; no accounts created.",
+    "checked_on": "2026-12-16"
   }
 ]
