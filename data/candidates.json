@@ -118,5 +118,11 @@
     "status": "under-review",
     "reason": "Arise standing wheelchair, developed at IIT Madras R2D2 and launched 2019-11-05, commercialization partner Phoenix Medical Systems. Current institutional overview https://r2d2.iitm.ac.in/ and resources https://r2d2.iitm.ac.in/resources state prescription required. Assistive hardware, verify present availability, pricing, clinical fitting requirements and consent; no efficacy claims.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://islevl.org/",
+    "status": "under-review",
+    "reason": "CSIR-IMTECH Chandigarh Indian Sign Language Enabled Virtual Laboratory; free accessible STEM learning videos, games, simulations and quizzes. Institutional collaboration and accessible-format copyright details https://islevl.org/accessibility. Verify actual navigation, ISL coverage, accessible controls, current resources and consent; no educational outcome claim.",
+    "checked_on": "2026-12-16"
   }
 ]
