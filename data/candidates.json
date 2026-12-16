@@ -299,5 +299,11 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0 Windows LaTeX editor/checker/builder explicitly designed for blind and sighted users. It documents screen-reader-friendly workflows, keyboard operation, accessible page/font explanations, Indian-language templates and fixes for Indian keyboard AltGr conflicts. Implementation is substantial, but author/organization India affiliation still needs independent confirmation and current NVDA/JAWS plus installer behavior requires hands-on verification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/SharadaReader",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0-or-later Windows document reader built for blind, low-vision and sighted users. It exposes PDF/Word/RTF/HTML/image text through native controls for NVDA, JAWS and Narrator, supports offline/optional online OCR for Indian scripts, Bharati braille/BRF output, keyboard navigation and signed releases. Privacy and signing policies are documented. Computer-access India affiliation still needs independent confirmation, and OCR accuracy claims plus current assistive-tech behavior require hands-on review.",
+    "checked_on": "2026-12-16"
   }
 ]
