@@ -82,5 +82,11 @@
     "status": "under-review",
     "reason": "Tactopus tactile books, cards, games and companion audio app; government ISTI portal identifies Social Alpha incubation and inclusive education purpose. Historical product evidence; current app availability, vendor status, pricing and consent unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://sugamyabharat.gov.in/",
+    "status": "under-review",
+    "reason": "Sugamya Bharat official government accessibility barrier reporting app; Android https://play.google.com/store/apps/details?id=com.geostat.sugamyabharatMOH and iOS https://apps.apple.com/in/app/sugamya-bharat-application/id6745538502 verified. Android listing updated 2026-06-05 and declares collection of location, personal info and photos; iOS declares no collection, despite complaint submission workflow. Flag platform-specific privacy discrepancy and verify actual behavior, language support, complaint handling and consent before admission; no efficacy claim.",
+    "checked_on": "2026-12-16"
   }
 ]
