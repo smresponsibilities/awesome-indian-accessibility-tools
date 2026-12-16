@@ -160,5 +160,11 @@
     "status": "under-review",
     "reason": "Keyboard shortcuts for clickable page elements, accessibility-focused Firefox extension https://addons.mozilla.org/en-US/firefox/addon/z-webkeybind/. India affiliation https://zendalona.com/privacy-policy/. Store main page GPL-2.0-only but version history https://addons.mozilla.org/en-CA/firefox/addon/z-webkeybind/versions/ says All Rights Reserved; licensing discrepancy unresolved. Required all-site access; no collection declared, not tested. Verify screen-reader behavior, permissions and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Danush-Aries/swara",
+    "status": "under-review",
+    "reason": "MIT Indic text-to-speech web application intended for blind/low-vision students; explicit Bengaluru affiliation https://github.com/Danush-Aries. Default mock engine only produces tones; optional real AI4Bharat engine requires model download. Do not represent prototype as verified functioning speech tool; audit accessibility, model licenses, real speech quality and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
