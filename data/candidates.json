@@ -94,5 +94,11 @@
     "status": "under-review",
     "reason": "Hear2Read NG Indic speech synthesizer for NVDA (Windows); NVDA official add-on store https://addonstore.nvaccess.org/?addonId=Hear2ReadNG&apiVersion=2026.3.2&channel=stable&language=en documents 11 Indic languages and Indian-accent English. Android NG edition https://play.google.com/store/apps/details?id=org.hear2read.h2rng requires Android 12+. India-facing project partnership evidence https://daisyindia.org/development-partner/. Verify voice-specific licensing, platform differences, offline runtime, pricing and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://signable.live/",
+    "status": "under-review",
+    "reason": "Live remote Indian Sign Language interpretation service; official government directory https://depwd.gov.in/en/hearing-impairment/ and Android https://play.google.com/store/apps/details?id=com.signable.user and iOS https://apps.apple.com/in/app/signable/id6477518760. Vendor describes free service for eligible individuals via VOSAP partnership https://signable.live/for-individuals-communicate-with-the-deaf/. Verify current eligibility, hours, pricing, video privacy and consent; no efficacy claim.",
+    "checked_on": "2026-12-16"
   }
 ]
