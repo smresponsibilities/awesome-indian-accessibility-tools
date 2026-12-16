@@ -58,5 +58,17 @@
     "status": "under-review",
     "reason": "I-Stem Nclude accessible information and career platform, offered on web, WhatsApp and IVR; official site identifies Indian disability-led organization and documents deployment updates through November 2026. Privacy terms https://inclusivestem.org/privacyandtermsofservice describe uploaded content handling. Verify specific service availability, pricing, language, retention practices and consent; no clinical claims.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/rbd.php",
+    "status": "under-review",
+    "reason": "TacRead refreshable braille display, IIT Delhi research; institutional documentation establishes affiliation. Verify current commercial availability, supported languages, operating system interoperability, price and consent; not certified as available.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/tactile_graphics.php",
+    "status": "under-review",
+    "reason": "IIT Delhi Centre of Excellence in Tactile Graphics and Raised Lines Foundation: tactile educational graphics including NCERT modules. Academic/assistive educational resource; check current ordering, formats, costs and consent; no effectiveness claim.",
+    "checked_on": "2026-12-16"
   }
 ]
