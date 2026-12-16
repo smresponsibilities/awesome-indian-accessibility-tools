@@ -291,8 +291,9 @@
   {
     "url": "https://github.com/DevGurav/pahunch",
     "status": "requires-manual-verification",
-    "reason": "MIT accessibility-audit tool for Indian citizen-service portals. Uses Playwright and axe-core to test task-level CAPTCHA alternatives, keyboard access, accessible names, language markup and scanned PDFs, and stores dated evidence. README is careful that automated checks are not screen-reader-user testing. Creator India affiliation still needs independent confirmation; live-site reproducibility and legal/operational assumptions remain manual gates.",
-    "checked_on": "2026-12-16"
+    "reason": "MIT accessibility-audit tool for Indian citizen-service portals. Uses Playwright and axe-core to test task-level CAPTCHA alternatives, keyboard access, accessible names, language markup and scanned PDFs, and stores dated evidence. README is careful that automated checks are not screen-reader-user testing. Creator India affiliation still needs independent confirmation; live-site reproducibility and legal/operational assumptions remain manual gates. Creator permission and India-affiliation confirmation requested in issue #7: https://github.com/smresponsibilities/awesome-indian-accessibility-tools/issues/7. Automated results must not be presented as screen-reader-user testing or a legal compliance verdict.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-indian-accessibility-tools/issues/7"
   },
   {
     "url": "https://github.com/Computer-access/LaTeX-Builder",
