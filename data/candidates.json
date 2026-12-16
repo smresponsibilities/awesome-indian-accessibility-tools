@@ -226,5 +226,11 @@
     "status": "under-review",
     "reason": "PLUTO hand rehabilitation robotic device using gamified exercises and biofeedback. IIT Madras R2D2 official project page plus institutional commercialization reference https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-hands-over-first-25-indigenously-developed . Distinguish research prototype from current PLUTO-H commercial variant; exact model availability, price, licensing, user safety and consent unresolved. No clinical efficacy or compliance claim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/nijatva/nijatva-keyboard",
+    "status": "under-review",
+    "reason": "Android offline Hindi/Hinglish/English keyboard; direct README and Apache-2.0 LICENSE inspected 2026-12-16. Implements live Roman-to-Devanagari composing, direct Devanagari layout, learned-word suggestions, long-press variants and editor action labels. Potential language access utility, not validated assistive technology. India affiliation of publisher unverified (Indian language focus is not proof); inspect permissions, network claims, typing privacy, accessibility APIs, device compatibility, source and consent before admission. No keyboard installed or private input collected.",
+    "checked_on": "2026-12-16"
   }
 ]
