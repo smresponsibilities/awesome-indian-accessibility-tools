@@ -232,5 +232,17 @@
     "status": "under-review",
     "reason": "Android offline Hindi/Hinglish/English keyboard; direct README and Apache-2.0 LICENSE inspected 2026-12-16. Implements live Roman-to-Devanagari composing, direct Devanagari layout, learned-word suggestions, long-press variants and editor action labels. Potential language access utility, not validated assistive technology. India affiliation of publisher unverified (Indian language focus is not proof); inspect permissions, network claims, typing privacy, accessibility APIs, device compatibility, source and consent before admission. No keyboard installed or private input collected.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/1919-14/ASHA-Voice",
+    "status": "under-review",
+    "reason": "MIT licensed voice-first demo for Indian ASHA health workers, created for India Runs on Voice hackathon. README inspected 2026-12-16: Hindi/Hinglish/English voice extraction, uncertainty-based confirmation, red-flag alert and cited evaluation logs; authors explicitly label demo only, not medical advice. Sensitive health data and clinical danger alerts require independent safety, privacy, consent, offline/network, Hindi accuracy, accessibility and human-review evaluation; publisher India affiliation not yet verified. Do not treat self-reported demo tests as independent clinical validation; no patient data accessed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/xIBBAx/clayvoyant",
+    "status": "under-review",
+    "reason": "MIT licensed local clay-animation filmmaking tool; README inspected 2026-12-16 documents text-authored scenes, offline rendering and anti-scam educational use, including docs/INDIA.md. Accessibility benefit (multilingual anti-fraud awareness) is only a potential use, not demonstrated assistive technology. Creator India affiliation unverified; review actual sample output, subtitles/audio accessibility, third-party dependencies, copyright and consent. Not admitted.",
+    "checked_on": "2026-12-16"
   }
 ]
