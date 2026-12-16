@@ -61,8 +61,8 @@ class API:
         except urllib.error.HTTPError as exc:
             # Never echo API response bodies, retry writes, or infer eligibility.
             if exc.code in (403, 429):
-                raise Unavailable("API rate limited or forbidden") from None
-            raise Unavailable("API request unavailable") from None
+                raise Unavailable("API rate limited or forbidden (HTTP " + str(exc.code) + ")") from None
+            raise Unavailable("API request unavailable (HTTP " + str(exc.code) + ")") from None
         except (OSError, ValueError):
             raise Unavailable("API request unavailable") from None
 
