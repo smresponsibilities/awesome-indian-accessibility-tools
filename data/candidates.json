@@ -184,5 +184,23 @@
     "status": "under-review",
     "reason": "ISL Dictionary Hindi, video-based general sign language dictionary Android app; store credits FDMSE at RKMVU Coimbatore and C-DAC Hyderabad with CBM India Trust support, and describes translation in 11 Indian languages. Separate publisher/project from ISLRTC Sign Learn; verify language-specific app availability, current institutional corroboration, pricing, accessibility, maintenance and consent. No runtime test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Sri-Krishna-V/Elu",
+    "status": "under-review",
+    "reason": "MIT-licensed Chrome MV3 reading accessibility extension: text simplification via WebGPU/WebLLM, read aloud, font adjustments and keyboard controls. README identifies AMD Slingshot 2026 hackathon; official eligibility requires enrollment in an Indian institution https://amdslingshot.in/; individual participation/affiliation still requires corroboration. Build/load-unpacked instructions only, official store distribution not verified. Model download, chrome.storage.sync, speech provider and claimed local processing need network/permissions audit; no clinical or WCAG claim; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://indiasigninghands.com/projects/ishnews/",
+    "status": "under-review",
+    "reason": "ISH News by India Signing Hands: accessible news in Indian Sign Language; provider and government directory corroboration https://indiasigninghands.com/ and https://depwd.gov.in/en/hearing-impairment/. Digital accessible media/service, not an open-source software claim. Verify current delivery platforms, languages beyond ISL, pricing, caption quality, availability and consent; no runtime test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.stamurai.com/",
+    "status": "under-review",
+    "reason": "Commercial mobile app for practicing stuttering-related speech exercises; provider offers a trial and describes guided exercises and calls. Indian institutional corroboration: https://depwd.gov.in/en/hearing-impairment/. Verify app-store availability, supported languages, actual subscription prices, health-data processing and consent; no clinical efficacy, regulatory or privacy compliance claim. No runtime test.",
+    "checked_on": "2026-12-16"
   }
 ]
