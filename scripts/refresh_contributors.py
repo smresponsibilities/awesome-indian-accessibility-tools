@@ -51,8 +51,11 @@ def main():
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
             output.write("matrix=" + json.dumps(matrix, separators=(",", ":")) + "\n")
             output.write("count=" + str(len(matrix["include"])) + "\n")
-    except (Unavailable, OSError, KeyError, TypeError, ValueError):
-        print("Contributor refresh discovery unavailable; inspect current main and API access.")
+    except Unavailable as exc:
+        print("Contributor refresh discovery unavailable: " + str(exc) + ".")
+        raise SystemExit(1) from None
+    except (OSError, KeyError, TypeError, ValueError):
+        print("Contributor refresh discovery unavailable; check runner output and configuration.")
         raise SystemExit(1) from None
 
 
