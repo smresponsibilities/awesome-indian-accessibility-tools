@@ -6,7 +6,7 @@ from contributor_feedback import API, REPO, SHA, Unavailable
 LIMIT = 50
 
 
-def discover(api, repo, base):
+def discover(api, repo, base, deferred=None):
     if not isinstance(repo, str) or not REPO.fullmatch(repo) or repo.split("/")[1] in (".", ".."):
         raise Unavailable("Invalid repository identity")
     if not isinstance(base, str) or not SHA.fullmatch(base):
@@ -34,12 +34,17 @@ def discover(api, repo, base):
                      and isinstance(head, str) and SHA.fullmatch(head)
                      and row["state"] == "open" and target["ref"] == "main"
                      and target["repo"]["full_name"].lower() == repo.lower()
-                     and target["sha"] == base)
+                     and isinstance(target["sha"], str) and SHA.fullmatch(target["sha"]))
         except (TypeError, KeyError, AttributeError):
             valid = False
         if not valid:
             raise Unavailable("Invalid or stale PR identity; rerun refresh")
         seen.add(number)
+        if target["sha"] != base:
+            # Defer stale PRs; never approve them or block unrelated current PRs.
+            if deferred is not None:
+                deferred.append(number)
+            continue
         result.append({"number": number, "base": base, "head": head})
     current()
     return {"include": sorted(result, key=lambda row: row["number"])}
@@ -47,7 +52,15 @@ def discover(api, repo, base):
 
 def main():
     try:
-        matrix = discover(API(os.environ.get("GITHUB_TOKEN")), os.environ.get("REPO"), os.environ.get("BASE_SHA"))
+        deferred = []
+        matrix = discover(API(os.environ.get("GITHUB_TOKEN")), os.environ.get("REPO"), os.environ.get("BASE_SHA"), deferred)
+        if deferred:
+            stale = ", ".join(map(str, sorted(deferred)))
+            print("Deferred stale PR identities (not approved): " + stale)
+            summary = os.environ.get("GITHUB_STEP_SUMMARY")
+            if summary:
+                with open(summary, "a", encoding="utf-8") as out:
+                    out.write("Deferred stale contributor PR identities (not approved): " + stale + "\\n")
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
             output.write("matrix=" + json.dumps(matrix, separators=(",", ":")) + "\n")
             output.write("count=" + str(len(matrix["include"])) + "\n")
