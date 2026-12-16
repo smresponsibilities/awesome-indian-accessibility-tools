@@ -247,8 +247,8 @@
   },
   {
     "url": "https://github.com/A-shlesh/Nudi",
-    "status": "under-review",
-    "reason": "MIT-licensed multilingual browser helper for older adults, direct README and manifest reviewed 2026-12-16. Kannada, Hindi and English; plain-language page explanation, read-aloud/voice commands, scam-warning explanations, family-assisted decisions and explicit elder approval. Project was a finalist at Bengaluru's wHACKiest 2026. Potential cognitive/digital accessibility utility, but not validated assistive technology or a clinically tested protection tool. Hosted mode can use AWS DynamoDB and third-party AI/voice providers; local mode described with SQLite/Ollama/offline rules. Verify actual accessibility with older users, screen readers, keyboard-only flows, consent, privacy, data retention, backend security and false-positive/false-negative behavior. No user testing or payment safety claims.",
+    "status": "requires-manual-verification",
+    "reason": "MIT multilingual Chrome extension for older adults; README, LICENSE, extension manifest and FastAPI backend directly reviewed 2026-12-16. Hindi/Kannada/English explanations, speech, family help and consent flow are relevant to digital/cognitive accessibility; the wHACKiest 2026 Bengaluru finalist claim is project-reported. Important blocker: backend/app/main.py currently allows CORS from every origin and comments that production deployment must lock it down. Privacy filters redact sensitive-looking text by patterns but cannot guarantee removal of all personal data. Optional hosted AI, voice and AWS DynamoDB create external data flows; local Ollama/offline mode is described. Not clinically validated or a certified assistive tool. Require backend hardening, privacy threat model, false-positive/negative assessment, keyboard/screen-reader/older-user testing and maintainers' permission. No runtime or user testing.",
     "checked_on": "2026-12-16"
   }
 ]
