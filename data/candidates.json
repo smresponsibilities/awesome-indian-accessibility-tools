@@ -202,5 +202,29 @@
     "status": "under-review",
     "reason": "Commercial mobile app for practicing stuttering-related speech exercises; provider offers a trial and describes guided exercises and calls. Indian institutional corroboration: https://depwd.gov.in/en/hearing-impairment/. Verify app-store availability, supported languages, actual subscription prices, health-data processing and consent; no clinical efficacy, regulatory or privacy compliance claim. No runtime test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.neomotion.in/neofly",
+    "status": "under-review",
+    "reason": "NeoFly personalized manual wheelchair, commercial assistive hardware; IIT Madras R2D2 project origin https://r2d2.iitm.ac.in/innovations/neofly-neobolt and manufacturer FAQ https://www.neomotion.in/faq explicitly identifies Chennai manufacturing and India-wide purchase. Made-to-order; exact current pricing, fit, availability and consent pending; no safety or clinical efficacy certification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.neomotion.in/neobolt",
+    "status": "under-review",
+    "reason": "NeoBolt powered attachment designed for NeoFly, distinct product from manual wheelchair and NeoStand. IIT Madras R2D2 corroboration https://r2d2.iitm.ac.in/innovations/neofly-neobolt; manufacturer FAQ https://www.neomotion.in/faq describes rechargeable battery and India-wide distribution. Compatibility outside NeoFly not established; price, road-use rules, safe fit, service and consent require review. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://r2d2.iitm.ac.in/innovations/kadam",
+    "status": "under-review",
+    "reason": "KADAM four-bar prosthetic knee joint for above-knee prostheses; IIT Madras R2D2 and Society for Biomedical Technology collaboration. Institutional page documents April 2022 launch and assessment/trial/purchase through Mobility India. Commercialized assistive hardware, not open source; current price, availability, professional fitting, independent safety evidence and consent pending. No clinical or compliance claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://r2d2.iitm.ac.in/innovations/pluto",
+    "status": "under-review",
+    "reason": "PLUTO hand rehabilitation robotic device using gamified exercises and biofeedback. IIT Madras R2D2 official project page plus institutional commercialization reference https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-hands-over-first-25-indigenously-developed . Distinguish research prototype from current PLUTO-H commercial variant; exact model availability, price, licensing, user safety and consent unresolved. No clinical efficacy or compliance claim.",
+    "checked_on": "2026-12-16"
   }
 ]
