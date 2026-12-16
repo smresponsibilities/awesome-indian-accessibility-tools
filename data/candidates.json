@@ -88,5 +88,11 @@
     "status": "under-review",
     "reason": "Sugamya Bharat official government accessibility barrier reporting app; Android https://play.google.com/store/apps/details?id=com.geostat.sugamyabharatMOH and iOS https://apps.apple.com/in/app/sugamya-bharat-application/id6745538502 verified. Android listing updated 2026-06-05 and declares collection of location, personal info and photos; iOS declares no collection, despite complaint submission workflow. Flag platform-specific privacy discrepancy and verify actual behavior, language support, complaint handling and consent before admission; no efficacy claim.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Hear2Read/hear2read-ng-nvda",
+    "status": "under-review",
+    "reason": "Hear2Read NG Indic speech synthesizer for NVDA (Windows); NVDA official add-on store https://addonstore.nvaccess.org/?addonId=Hear2ReadNG&apiVersion=2026.3.2&channel=stable&language=en documents 11 Indic languages and Indian-accent English. Android NG edition https://play.google.com/store/apps/details?id=org.hear2read.h2rng requires Android 12+. India-facing project partnership evidence https://daisyindia.org/development-partner/. Verify voice-specific licensing, platform differences, offline runtime, pricing and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
