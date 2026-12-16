@@ -2,19 +2,169 @@
   {
     "url": "https://www.trestlelabs.com/",
     "status": "under-review",
-    "reason": "Kibo official site confirms document access work; identify current product and platform.",
-    "checked_on": "2026-12-12"
+    "reason": "Kibo official site confirms document access work; identify current product and platform. Directory-owner editorial shortlist approved 2026-12-16; not admitted. Final eligibility and directory-specific consent required.",
+    "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/jellow-aac/Jellow-aacWebapp",
     "status": "under-review",
-    "reason": "Academic web implementation described as under development; verify availability and license.",
-    "checked_on": "2026-12-12"
+    "reason": "Academic web implementation described as under development; verify availability and license. Directory-owner editorial shortlist approved 2026-12-16; not admitted. Final eligibility and directory-specific consent required.",
+    "checked_on": "2026-12-16"
   },
   {
     "url": "https://tdil-dc.in/index.php?lang=en&option=com_vertical&parentid=85",
     "status": "under-review",
     "reason": "Institutional TTS catalog; verify individual products and support.",
     "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://blimey.live/",
+    "status": "under-review",
+    "reason": "Blimey: screen-reader-based computer literacy learning tool, successor to EYE, official installation guide and EnAble India evidence https://www.enableindia.org/platforms/blimey/ . Verify supported platforms and current accessibility and license details. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.fossunited.org/hack/fosshack26/p/fn8vbr3o1n",
+    "status": "under-review",
+    "reason": "EyeComm: open-source vision-based hands-free communication research prototype from FOSS Hack. Verify canonical source, license, Indian affiliation and usable release; no efficacy claim. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://sit.iitd.ac.in/impact/assistech/",
+    "status": "under-review",
+    "reason": "IIT Delhi RAVI (Reading Assistant for Visually Impaired): official institutional account documents conversion of STEM PDF equations, tables and diagrams into screen-reader-compatible formats. Academic tool; direct deployment, platform, languages, pricing, availability and consent need verification. No clinical/compliance claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smtiitm/Fastspeech2_HS",
+    "status": "under-review",
+    "reason": "IIT Madras Speech Technology Consortium Indic TTS research code for disability aids and other uses. Official README identifies institution; verify license, accessible end-user deployment, language models, current maintenance and consent. Academic rather than certified assistive application.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/smartcane.php",
+    "status": "under-review",
+    "reason": "IIT Delhi SmartCane: electronic obstacle-sensing assistive cane attachment; official project documentation establishes India affiliation. Verify current retail availability, price, service, intended use and consent; no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/onboard.php",
+    "status": "under-review",
+    "reason": "IIT Delhi OnBoard: user-triggered bus identification and homing system, documented by institutional project page. Deployment requires compatible bus infrastructure; current participating cities, availability, price and consent unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://inclusivestem.org/",
+    "status": "under-review",
+    "reason": "I-Stem Nclude accessible information and career platform, offered on web, WhatsApp and IVR; official site identifies Indian disability-led organization and documents deployment updates through November 2026. Privacy terms https://inclusivestem.org/privacyandtermsofservice describe uploaded content handling. Verify specific service availability, pricing, language, retention practices and consent; no clinical claims.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/rbd.php",
+    "status": "under-review",
+    "reason": "TacRead refreshable braille display, IIT Delhi research; institutional documentation establishes affiliation. Verify current commercial availability, supported languages, operating system interoperability, price and consent; not certified as available.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://assistech.iitd.ac.in/tactile_graphics.php",
+    "status": "under-review",
+    "reason": "IIT Delhi Centre of Excellence in Tactile Graphics and Raised Lines Foundation: tactile educational graphics including NCERT modules. Academic/assistive educational resource; check current ordering, formats, costs and consent; no effectiveness claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.avazapp.com/products/avaz-aac-app/",
+    "status": "under-review",
+    "reason": "Commercial picture/text AAC app for iPad and Android, regional vocabulary and two-week trial. IIT Madras origins documented https://acr.iitm.ac.in/ajit-narayanan-founder-ceo-of-invention-labs/ and https://www.avazapp.com/about-us/; now part of PRC-Saltillo. Current India price did not load; verify edition/languages, privacy and consent, no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.indiascienceandtechnology.gov.in/technologies/tactopus",
+    "status": "under-review",
+    "reason": "Tactopus tactile books, cards, games and companion audio app; government ISTI portal identifies Social Alpha incubation and inclusive education purpose. Historical product evidence; current app availability, vendor status, pricing and consent unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://sugamyabharat.gov.in/",
+    "status": "under-review",
+    "reason": "Sugamya Bharat official government accessibility barrier reporting app; Android https://play.google.com/store/apps/details?id=com.geostat.sugamyabharatMOH and iOS https://apps.apple.com/in/app/sugamya-bharat-application/id6745538502 verified. Android listing updated 2026-06-05 and declares collection of location, personal info and photos; iOS declares no collection, despite complaint submission workflow. Flag platform-specific privacy discrepancy and verify actual behavior, language support, complaint handling and consent before admission; no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Hear2Read/hear2read-ng-nvda",
+    "status": "under-review",
+    "reason": "Hear2Read NG Indic speech synthesizer for NVDA (Windows); NVDA official add-on store https://addonstore.nvaccess.org/?addonId=Hear2ReadNG&apiVersion=2026.3.2&channel=stable&language=en documents 11 Indic languages and Indian-accent English. Android NG edition https://play.google.com/store/apps/details?id=org.hear2read.h2rng requires Android 12+. India-facing project partnership evidence https://daisyindia.org/development-partner/. Verify voice-specific licensing, platform differences, offline runtime, pricing and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://signable.live/",
+    "status": "under-review",
+    "reason": "Live remote Indian Sign Language interpretation service; official government directory https://depwd.gov.in/en/hearing-impairment/ and Android https://play.google.com/store/apps/details?id=com.signable.user and iOS https://apps.apple.com/in/app/signable/id6477518760. Vendor describes free service for eligible individuals via VOSAP partnership https://signable.live/for-individuals-communicate-with-the-deaf/. Verify current eligibility, hours, pricing, video privacy and consent; no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://guidelines.india.gov.in/activity/sugamyaweb-empowering-digital-accessibility-across-india/",
+    "status": "under-review",
+    "reason": "SugamyaWeb accessibility testing/remediation platform, official Indian government GIGW source documents deployment since December 2022 and government department use. Distinct from Sugamya Bharat reporting app. Verify direct access, public availability, licensing, supported checks, pricing and consent; do not treat automated checks or government-reported outcomes as certification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sugamyapustakalaya.org.in/gettingStartedLink.action",
+    "status": "under-review",
+    "reason": "Sugamya Pustakalaya Indian accessible digital library, official documentation describes integration with Bookshare and registration via DAISY Forum of India member organizations; catalogue open to browse but downloads restricted to eligible print-disabled users. Formats include DAISY, EPUB and BRF per official FAQ. Verify current membership costs, language coverage, accessibility and consent; no accounts created.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://home.iitm.ac.in/r2d2/Arise.html",
+    "status": "under-review",
+    "reason": "Arise standing wheelchair, developed at IIT Madras R2D2 and launched 2019-11-05, commercialization partner Phoenix Medical Systems. Current institutional overview https://r2d2.iitm.ac.in/ and resources https://r2d2.iitm.ac.in/resources state prescription required. Assistive hardware, verify present availability, pricing, clinical fitting requirements and consent; no efficacy claims.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://islevl.org/",
+    "status": "under-review",
+    "reason": "CSIR-IMTECH Chandigarh Indian Sign Language Enabled Virtual Laboratory; free accessible STEM learning videos, games, simulations and quizzes. Institutional collaboration and accessible-format copyright details https://islevl.org/accessibility. Verify actual navigation, ISL coverage, accessible controls, current resources and consent; no educational outcome claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.neomotion.in/neostand",
+    "status": "under-review",
+    "reason": "NeoStand motorized standing wheelchair developed by IIT Madras R2D2 and NeoMotion, distinct from manual Arise already in queue. Institutional evidence https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-develops-indias-most-customizable-indigenously and India vendor availability claims https://www.neomotion.in/faq. Verify individualized fitting, exact current prices and stock, service and consent; no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://r2d2.iitm.ac.in/innovations/yd-one",
+    "status": "under-review",
+    "reason": "YD One ultralight active manual wheelchair developed at IIT Madras R2D2 and manufactured by Thryv Mobility https://www.thryvmobility.com/ydone. Government launch announcement 2025-07-16 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145392&lang=2&reg=48 and IIT Madras documents delivery of first 25 units to Army Hospital on 2026-06-22 https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-hands-over-first-25-indigenously-developed. Verify retail pricing, fitting, availability, service and consent; no efficacy claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/lios",
+    "status": "under-review",
+    "reason": "LIOS OCR and low-vision text reader from Kerala-based Zendalona nonprofit. Source https://github.com/zendalona/lios, package documentation https://manpages.ubuntu.com/manpages/resolute/man1/lios.1.html, affiliation and accessibility intended use https://solve.mit.edu/solutions/89409. Supports scanner/camera/PDF/image OCR, text highlighting and speech conversion; verify keyboard/screen-reader behavior, current language packs, privacy, installation and consent; no compliance claim.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/world-map-explorer-v2",
+    "status": "under-review",
+    "reason": "AGPL-3.0 educational accessible map explorer; keyboard navigation, spoken announcements and search. Live manual https://map.zendalona.com/src/pages/user-guide/index.html. Kerala nonprofit affiliation https://zendalona.com/privacy-policy/. Verify map data dependencies, IP geolocation privacy, screen-reader interoperability and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/ibus-braille",
+    "status": "under-review",
+    "reason": "GPL-2.0 Braille keyboard input engine for Linux IBus. Debian stable package https://packages.debian.org/en/trixie/ibus-braille and user documentation https://zendalona.com/project/ibus-user-guide/. India affiliation https://zendalona.com/about-us/. Verify contracted Braille tables, language coverage and actual installation; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/z.WebKeyBind",
+    "status": "under-review",
+    "reason": "Keyboard shortcuts for clickable page elements, accessibility-focused Firefox extension https://addons.mozilla.org/en-US/firefox/addon/z-webkeybind/. India affiliation https://zendalona.com/privacy-policy/. Store main page GPL-2.0-only but version history https://addons.mozilla.org/en-CA/firefox/addon/z-webkeybind/versions/ says All Rights Reserved; licensing discrepancy unresolved. Required all-site access; no collection declared, not tested. Verify screen-reader behavior, permissions and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Danush-Aries/swara",
+    "status": "under-review",
+    "reason": "MIT Indic text-to-speech web application intended for blind/low-vision students; explicit Bengaluru affiliation https://github.com/Danush-Aries. Default mock engine only produces tones; optional real AI4Bharat engine requires model download. Do not represent prototype as verified functioning speech tool; audit accessibility, model licenses, real speech quality and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
