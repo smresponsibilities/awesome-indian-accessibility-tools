@@ -312,5 +312,11 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later Windows keyboard suite for 13 Indian languages, with editable layouts, a bundled editor, old-font Unicode conversion and NVDA-announced typing. The repository documents source builds, GitHub Actions/SignPath signing and an offline privacy policy stating typed text is neither stored nor sent. Computer-access India affiliation still needs independent confirmation and current NVDA/Windows behavior needs hands-on verification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/muhammedmusthafarvedappal/Ninada-tts-nvda",
+    "status": "requires-manual-verification",
+    "reason": "MIT NVDA add-on providing multilingual neural text-to-speech including Indian languages, with an accessible voice manager and downloadable voices. The repository is implementation-focused rather than a generic accessibility concept, but creator India affiliation, model/voice licensing, network/download behavior and current NVDA compatibility still require independent verification.",
+    "checked_on": "2026-12-19"
   }
 ]
