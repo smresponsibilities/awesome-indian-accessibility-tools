@@ -6,7 +6,9 @@ Find India-affiliated assistive technology by intended use, platform and availab
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
-No entries have cleared all admission gates yet. This is a review branch, not a launch-ready directory.
+## Communication aids
+
+- [ISL Connect](https://github.com/piyushkataria0403-ctrl/isl-connect) — Experimental communication prototype with webcam hand-landmark visualization and opt-in online speech transcription. Not a validated Indian Sign Language translator [Evidence](https://github.com/piyushkataria0403-ctrl/piyushkataria0403-ctrl).
 
 ## Contribute
 

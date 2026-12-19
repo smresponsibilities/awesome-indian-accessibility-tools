@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "name": "ISL Connect",
+    "category": "Communication aids",
+    "url": "https://github.com/piyushkataria0403-ctrl/isl-connect",
+    "primary_source": "https://github.com/piyushkataria0403-ctrl/isl-connect#current-prototype",
+    "affiliation_source": "https://github.com/piyushkataria0403-ctrl/piyushkataria0403-ctrl",
+    "affiliation_evidence": "The maintainer's public profile README explicitly states an India affiliation.",
+    "description": "Experimental communication prototype with webcam hand-landmark visualization and opt-in online speech transcription. Not a validated Indian Sign Language translator",
+    "verified_on": "2026-12-19",
+    "status": "documented",
+    "metadata": {
+      "platforms": [
+        "Windows 11 (maintainer-reported CLI checks)",
+        "Local web demo (documented; not independently tested)"
+      ],
+      "languages": [
+        "en-IN speech example documented; validated sign-language coverage not established"
+      ],
+      "availability": "Public source and local setup instructions. Vision modes require separately downloaded models; optional speech mode sends audio to an online recognition service after confirmation.",
+      "pricing": "Source available at no charge; not a commercial offering.",
+      "license": "MIT (repository code only; external models and service terms separate)",
+      "type": "Open-source research prototype",
+      "consent_source": "https://github.com/smresponsibilities/awesome-indian-accessibility-tools/issues/5#issuecomment-7775770033"
+    },
+    "sources": [
+      "https://github.com/piyushkataria0403-ctrl/isl-connect/blob/main/LICENSE",
+      "https://github.com/piyushkataria0403-ctrl/isl-connect/blob/main/docs/isl-validation.md",
+      "https://github.com/piyushkataria0403-ctrl/isl-connect/blob/main/web/README.md",
+      "https://github.com/smresponsibilities/awesome-indian-accessibility-tools/issues/5#issuecomment-7775770033"
+    ]
+  }
+]
