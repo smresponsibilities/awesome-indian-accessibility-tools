@@ -312,5 +312,23 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later Windows keyboard suite for 13 Indian languages, with editable layouts, a bundled editor, old-font Unicode conversion and NVDA-announced typing. The repository documents source builds, GitHub Actions/SignPath signing and an offline privacy policy stating typed text is neither stored nor sent. Computer-access India affiliation still needs independent confirmation and current NVDA/Windows behavior needs hands-on verification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/muhammedmusthafarvedappal/Ninada-tts-nvda",
+    "status": "requires-manual-verification",
+    "reason": "MIT NVDA add-on providing multilingual neural text-to-speech including Indian languages, with an accessible voice manager and downloadable voices. The repository is implementation-focused rather than a generic accessibility concept, but creator India affiliation, model/voice licensing, network/download behavior and current NVDA compatibility still require independent verification.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/Shreyash-dev06/saksham-path-web-accessibility-extension",
+    "status": "requires-manual-verification",
+    "reason": "MIT browser accessibility assistant implementing text reading, reading guide/magnifier, typography/contrast/cursor controls and Indian-language translation in a Manifest V3 extension. Creator India affiliation, actual assistive-tech usability, Hindi/translation/TTS behavior, content-script privacy and maintainer permission require hands-on verification.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/AlbinMK745/Summer-Internship---ISL-Word-Assistant",
+    "status": "requires-manual-verification",
+    "reason": "MIT Chrome extension for Indian Sign Language assistance that highlights supported words on webpages and displays corresponding sign videos. It has a concrete Manifest V3-style extension structure and local settings. Creator India/institutional affiliation, sign-video licensing/provenance, vocabulary quality, keyboard/screen-reader behavior and maintainer permission need independent verification.",
+    "checked_on": "2026-12-19"
   }
 ]
